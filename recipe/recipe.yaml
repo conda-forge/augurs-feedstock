@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: augurs
-  version: "0.11.0"
+  version: "0.11.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/augurs-${{ version }}.tar.gz
-  sha256: 096cc499806cdb78128eb65542f0b650b6d34aac7410497866c13670b1092932
+  sha256: e3704d2ce39ab6a9f7c79b8eca31c1d77ba506c5d8a6e0124f22746370d34663
 
 build:
   number: 0
